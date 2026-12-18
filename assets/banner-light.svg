@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Le Thanh Kha — Full-Stack Software Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <radialGradient id="glow-right-light" cx="84%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#0891B2" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0891B2" stop-opacity="0.75"/>
+      <stop offset="75%" stop-color="#0D9488" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="layer-top-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="layer-mid-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0E7490" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="layer-bot-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.14"/>
+    </linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" opacity="0.38"/>
+    </pattern>
+    <clipPath id="clip-banner-light">
+      <rect x="0.5" y="0.5" width="1199" height="279" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+    .float-1 { animation: floatSlow 4.8s ease-in-out infinite; }
+    .float-2 { animation: floatSlow 4.8s ease-in-out 0.6s infinite; }
+    .float-3 { animation: floatSlow 4.8s ease-in-out 1.2s infinite; }
+  </style>
+
+  <g clip-path="url(#clip-banner-light)">
+    <!-- Background -->
+    <rect width="1200" height="280" fill="url(#bg-light)"/>
+    <rect width="1200" height="280" fill="url(#grid-light)"/>
+    <rect width="1200" height="280" fill="url(#glow-right-light)"/>
+
+    <!-- Top & bottom subtle accent bars -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accent-line-light)"/>
+    <rect x="0" y="278" width="1200" height="2" fill="url(#accent-line-light)" opacity="0.35"/>
+
+    <!-- Monogram Badge TK -->
+    <g transform="translate(52, 56)">
+      <rect x="0" y="0" width="76" height="76" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <path d="M12 4 H4 V12 M64 4 H72 V12 M4 64 V72 H12 M72 64 V72 H64" fill="none" stroke="#0891B2" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="38" y="48" text-anchor="middle" class="font-mono" font-size="28" font-weight="700" fill="#0E7490" letter-spacing="2">TK</text>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(152, 56)">
+      <rect x="0" y="0" width="276" height="28" rx="14" fill="#ECFEFF" stroke="#A5F3FC" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#0891B2" class="pulse"/>
+      <text x="29" y="18.5" class="font-mono" font-size="11.5" font-weight="600" fill="#0E7490" letter-spacing="0.9">OPEN TO INTERN / FRESHER ROLES</text>
+    </g>
+
+    <!-- Main Identity -->
+    <text x="152" y="132" class="font-sans" font-size="44" font-weight="800" fill="#0F172A" letter-spacing="1.6">LE THANH KHA</text>
+    <text x="152" y="164" class="font-sans" font-size="17" font-weight="400" fill="#475569">Full-Stack Software Engineer  ·  Software Engineering @ IUH  ·  Ho Chi Minh City</text>
+
+    <!-- 3-Layer Architecture Pills -->
+    <g transform="translate(52, 206)">
+      <rect x="0" y="0" width="228" height="34" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="14" y="21.5" class="font-mono" font-size="11.5" font-weight="700" fill="#0891B2">UI</text>
+      <text x="38" y="21.5" class="font-sans" font-size="12.5" fill="#334155">React 19 · TypeScript · Tailwind</text>
+
+      <rect x="242" y="0" width="248" height="34" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="256" y="21.5" class="font-mono" font-size="11.5" font-weight="700" fill="#0D9488">API</text>
+      <text x="288" y="21.5" class="font-sans" font-size="12.5" fill="#334155">Node.js · Hono · Spring Boot</text>
+
+      <rect x="504" y="0" width="254" height="34" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="518" y="21.5" class="font-mono" font-size="11.5" font-weight="700" fill="#0284C7">DATA</text>
+      <text x="558" y="21.5" class="font-sans" font-size="12.5" fill="#334155">PostgreSQL · Redis · Docker</text>
+    </g>
+
+    <!-- Right-side Three-Layer Isometric Sculpture -->
+    <g transform="translate(880, 44)">
+      <line x1="130" y1="54" x2="130" y2="176" stroke="#0891B2" stroke-width="1" stroke-dasharray="3 4" opacity="0.45"/>
+
+      <g class="float-3">
+        <polygon points="130,136 246,166 130,196 14,166" fill="url(#layer-bot-l)" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.2"/>
+        <text x="130" y="170" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#0369A1" letter-spacing="2.5">DATA LAYER</text>
+      </g>
+
+      <g class="float-2">
+        <polygon points="130,84 246,114 130,144 14,114" fill="url(#layer-mid-l)" stroke="#0D9488" stroke-opacity="0.7" stroke-width="1.3"/>
+        <text x="130" y="118" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#0F766E" letter-spacing="2.5">API LAYER</text>
+      </g>
+
+      <g class="float-1">
+        <polygon points="130,32 246,62 130,92 14,62" fill="url(#layer-top-l)" stroke="#0891B2" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="130" y="66" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#155E75" letter-spacing="2.5">UI LAYER</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+</svg>
