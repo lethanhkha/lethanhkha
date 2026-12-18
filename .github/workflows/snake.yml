@@ -1,8 +1,8 @@
-name: Generate Snake Animation
+name: Update Profile Visuals
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # Run every 12 hours
+    - cron: "0 */12 * * *" # Refresh metrics and snake every 12 hours
   workflow_dispatch:
   push:
     branches:
@@ -16,15 +16,33 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate contribution grid snake SVG
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run metrics generator tests
+        run: node --test scripts/generate-metrics.test.mjs
+
+      - name: Generate self-hosted GitHub metric SVGs
+        run: node scripts/generate-metrics.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+
+      - name: Generate contribution grid snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=0891b2
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=22d3ee&color_dots=#161b22,#083344,#155e75,#0891b2,#22d3ee
 
-      - name: Push SVGs to output branch
+      - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v5.0.0
         with:
           target_branch: output
