@@ -49,57 +49,61 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
           <img src="https://img.shields.io/badge/Live-oruva.lethanhkha.id.vn-0D9488?style=flat-square" alt="Oruva Live" />
         </a>
       </h4>
-      <sub><b>Personal Habit Tracker PWA</b> · Production</sub>
+      <sub><b>Personal Habit Tracker PWA</b> · v2.0 · Live</sub>
       <p>
-        Personal habit tracker with boolean &amp; measurable habits, schedule-aware streaks, 5-level activity heatmaps, and dual themes — installable as a PWA and deployed on Linux VPS.
+        Personal habit tracker PWA with boolean &amp; measurable habits, schedule-aware streaks with Streak Freeze, 11 gamification milestones, offline-first IndexedDB sync queue, timezone-aware Web Push reminders, and Oruva AI Habit Coach (Gemini API).
       </p>
       <p>
-        <b>Architecture:</b> TypeScript monorepo with shared validation, React client, Hono API, and PostgreSQL via Drizzle ORM.
+        <b>Architecture:</b> TypeScript monorepo (<code>shared</code>, <code>server</code>, <code>client</code>) with React 19, Hono API, PostgreSQL via Drizzle ORM, and multi-stage Docker deployment on Linux VPS.
       </p>
       <p>
-        <code>React 19</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>PWA</code>
+        <code>React 19</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>PWA</code> <code>Gemini API</code>
       </p>
       <a href="https://portfolio.lethanhkha.id.vn/?project=oruva" target="_blank">Case Study &rarr;</a>
     </td>
     <td width="50%" valign="top">
       <h4>
         <code>02</code>&nbsp;
-        <a href="https://portfolio.lethanhkha.id.vn/?project=tideway" target="_blank">Tideway</a>
+        <a href="https://github.com/lethanhkha/solva">Solva</a>
         &nbsp;
-        <img src="https://img.shields.io/badge/Status-In%20Planning-0891B2?style=flat-square" alt="In Planning" />
+        <a href="https://solva.lethanhkha.id.vn" target="_blank">
+          <img src="https://img.shields.io/badge/Live-solva.lethanhkha.id.vn-0D9488?style=flat-square" alt="Solva Live" />
+        </a>
       </h4>
-      <sub><b>Personal Finance &amp; Multi-Wallet App</b> · Architecture Drafted</sub>
+      <sub><b>Minimalist Task &amp; Project Manager</b> · Live</sub>
       <p>
-        Planned personal finance workspace covering multiple wallets, an income/expense/transfer ledger, category budgets, and monthly cash-flow reporting in one unified view.
+        High-speed personal task &amp; project manager inspired by Things 3 and Linear — 4 smart views (Inbox, Today + Overdue, Upcoming, Completed), project sections &amp; progress tracking, Quick Add (<code>Q</code>), AI Note-to-Tasks (<code>A</code>), Command Palette, drag-and-drop, and Optimistic UI with 5s Undo Toast.
       </p>
       <p>
-        <b>Design Focus:</b> Exact decimal arithmetic (<code>decimal.js</code>) and ACID database transactions for balance consistency.
+        <b>Architecture:</b> TypeScript monorepo with shared Zod validation, React 19 + TanStack Query client, Hono 4 REST API, PostgreSQL via Drizzle ORM, and automated CI/CD to Linux VPS.
       </p>
       <p>
-        <code>React</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>decimal.js</code>
+        <code>React 19</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>Tailwind v4</code>
       </p>
-      <a href="https://portfolio.lethanhkha.id.vn/?project=tideway" target="_blank">Architecture Overview &rarr;</a>
+      <a href="https://github.com/lethanhkha/solva">Source Code &rarr;</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>
         <code>03</code>&nbsp;
-        <a href="https://portfolio.lethanhkha.id.vn/?project=daybreak" target="_blank">Daybreak</a>
+        <a href="https://github.com/lethanhkha/grava">Grada</a>
         &nbsp;
-        <img src="https://img.shields.io/badge/Status-In%20Planning-0284C7?style=flat-square" alt="In Planning" />
+        <a href="https://grada.lethanhkha.id.vn" target="_blank">
+          <img src="https://img.shields.io/badge/Live-grada.lethanhkha.id.vn-0D9488?style=flat-square" alt="Grada Live" />
+        </a>
       </h4>
-      <sub><b>Time-blocking &amp; Personal Planning</b> · Architecture Drafted</sub>
+      <sub><b>Online Practice &amp; Exam Platform</b> · Live</sub>
       <p>
-        Planned productivity workspace connecting task lists, subtasks, Kanban boards, drag-and-drop weekly time blocks, and reminders into a single focused Today overview.
+        Editorial Paper-styled online practice &amp; examination platform for instructors, students, and admins — 4-type question bank with KaTeX &amp; image validation, immutable <code>ExamRevision</code> publishing, minimalist OMR exam room with server timer &amp; offline autosave, red-pen essay grading, and score analytics.
       </p>
       <p>
-        <b>Design Focus:</b> Connecting to-do lists directly with available calendar time blocks, backed by Redis reminder processing.
+        <b>Architecture:</b> Full-stack Next.js 15 (App Router, standalone) with PostgreSQL 16 via Prisma ORM, Redis 7 rate-limiting, and Better Auth (Google OAuth + Resend).
       </p>
       <p>
-        <code>React</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>Redis</code>
+        <code>Next.js 15</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma ORM</code> <code>Redis</code> <code>Better Auth</code>
       </p>
-      <a href="https://portfolio.lethanhkha.id.vn/?project=daybreak" target="_blank">Architecture Overview &rarr;</a>
+      <a href="https://github.com/lethanhkha/grava">Source Code &rarr;</a>
     </td>
     <td width="50%" valign="top">
       <h4>
@@ -121,6 +125,46 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
         <code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>Vite</code> <code>CSS</code>
       </p>
       <a href="https://portfolio.lethanhkha.id.vn/" target="_blank">Visit Portfolio &rarr;</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>
+        <code>05</code>&nbsp;
+        <a href="https://portfolio.lethanhkha.id.vn/?project=tideway" target="_blank">Tideway</a>
+        &nbsp;
+        <img src="https://img.shields.io/badge/Status-In%20Planning-0891B2?style=flat-square" alt="In Planning" />
+      </h4>
+      <sub><b>Personal Finance &amp; Multi-Wallet App</b> · Architecture Drafted</sub>
+      <p>
+        Planned personal finance workspace covering multiple wallets, an income/expense/transfer ledger, category budgets, and monthly cash-flow reporting in one unified view.
+      </p>
+      <p>
+        <b>Design Focus:</b> Exact decimal arithmetic (<code>decimal.js</code>) and ACID database transactions for balance consistency.
+      </p>
+      <p>
+        <code>React</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>decimal.js</code>
+      </p>
+      <a href="https://portfolio.lethanhkha.id.vn/?project=tideway" target="_blank">Architecture Overview &rarr;</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>
+        <code>06</code>&nbsp;
+        <a href="https://portfolio.lethanhkha.id.vn/?project=daybreak" target="_blank">Daybreak</a>
+        &nbsp;
+        <img src="https://img.shields.io/badge/Status-In%20Planning-0284C7?style=flat-square" alt="In Planning" />
+      </h4>
+      <sub><b>Time-blocking &amp; Personal Planning</b> · Architecture Drafted</sub>
+      <p>
+        Planned productivity workspace connecting task lists, subtasks, Kanban boards, drag-and-drop weekly time blocks, and reminders into a single focused Today overview.
+      </p>
+      <p>
+        <b>Design Focus:</b> Connecting to-do lists directly with available calendar time blocks, backed by Redis reminder processing.
+      </p>
+      <p>
+        <code>React</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>Redis</code>
+      </p>
+      <a href="https://portfolio.lethanhkha.id.vn/?project=daybreak" target="_blank">Architecture Overview &rarr;</a>
     </td>
   </tr>
 </table>
