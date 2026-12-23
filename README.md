@@ -49,7 +49,7 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
           <img src="https://img.shields.io/badge/Live-oruva.lethanhkha.id.vn-0D9488?style=flat-square" alt="Oruva Live" />
         </a>
       </h4>
-      <sub><b>Personal Habit Tracker PWA</b> · v2.0 · Live</sub>
+      <sub><b>Personal Habit Tracker PWA</b> · v2.0 · Nearing Completion</sub>
       <p>
         Personal habit tracker PWA with boolean &amp; measurable habits, schedule-aware streaks with Streak Freeze, 11 gamification milestones, offline-first IndexedDB sync queue, timezone-aware Web Push reminders, and Oruva AI Habit Coach (Gemini API).
       </p>
@@ -59,7 +59,7 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
       <p>
         <code>React 19</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>PWA</code> <code>Gemini API</code>
       </p>
-      <a href="https://portfolio.lethanhkha.id.vn/?project=oruva" target="_blank">Case Study &rarr;</a>
+      <a href="https://portfolio.lethanhkha.id.vn/?project=oruva" target="_blank">Case Study &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/lethanhkha/oruva">Source Code &rarr;</a>
     </td>
     <td width="50%" valign="top">
       <h4>
@@ -70,7 +70,7 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
           <img src="https://img.shields.io/badge/Live-solva.lethanhkha.id.vn-0D9488?style=flat-square" alt="Solva Live" />
         </a>
       </h4>
-      <sub><b>Minimalist Task &amp; Project Manager</b> · Live</sub>
+      <sub><b>Minimalist Task &amp; Project Manager</b> · Nearing Completion</sub>
       <p>
         High-speed personal task &amp; project manager inspired by Things 3 and Linear — 4 smart views (Inbox, Today + Overdue, Upcoming, Completed), project sections &amp; progress tracking, Quick Add (<code>Q</code>), AI Note-to-Tasks (<code>A</code>), Command Palette, drag-and-drop, and Optimistic UI with 5s Undo Toast.
       </p>
@@ -78,9 +78,9 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
         <b>Architecture:</b> TypeScript monorepo with shared Zod validation, React 19 + TanStack Query client, Hono 4 REST API, PostgreSQL via Drizzle ORM, and automated CI/CD to Linux VPS.
       </p>
       <p>
-        <code>React 19</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>Tailwind v4</code>
+        <code>React 19</code> <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>TanStack Query</code>
       </p>
-      <a href="https://github.com/lethanhkha/solva">Source Code &rarr;</a>
+      <a href="https://portfolio.lethanhkha.id.vn/?project=solva" target="_blank">Case Study &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/lethanhkha/solva">Source Code &rarr;</a>
     </td>
   </tr>
   <tr>
@@ -93,7 +93,7 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
           <img src="https://img.shields.io/badge/Live-grada.lethanhkha.id.vn-0D9488?style=flat-square" alt="Grada Live" />
         </a>
       </h4>
-      <sub><b>Online Practice &amp; Exam Platform</b> · Live</sub>
+      <sub><b>Online Practice &amp; Exam Platform</b> · Nearing Completion</sub>
       <p>
         Editorial Paper-styled online practice &amp; examination platform for instructors, students, and admins — 4-type question bank with KaTeX &amp; image validation, immutable <code>ExamRevision</code> publishing, minimalist OMR exam room with server timer &amp; offline autosave, red-pen essay grading, and score analytics.
       </p>
@@ -103,7 +103,7 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
       <p>
         <code>Next.js 15</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma ORM</code> <code>Redis</code> <code>Better Auth</code>
       </p>
-      <a href="https://github.com/lethanhkha/grava">Source Code &rarr;</a>
+      <a href="https://portfolio.lethanhkha.id.vn/?project=grada" target="_blank">Case Study &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/lethanhkha/grava">Source Code &rarr;</a>
     </td>
     <td width="50%" valign="top">
       <h4>
@@ -116,10 +116,10 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
       </h4>
       <sub><b>Personal Engineering Showcase</b> · Live</sub>
       <p>
-        Bilingual (EN/VI) React + TypeScript + Three.js portfolio featuring an obsidian-and-cyan visual system, UI/API/Data 3D sculpture, infinite 3D arc project carousel, and accessible native dialogs.
+        Bilingual (EN/VI) React + TypeScript + Three.js portfolio with light/dark themes, obsidian-and-cyan visual system, UI/API/Data 3D sculpture, 5-project 3D arc carousel, and accessible native dialogs.
       </p>
       <p>
-        <b>Highlights:</b> Deep-linked project modals (<code>?project=...</code>), keyboard &amp; swipe navigation, and reduced-motion support.
+        <b>Highlights:</b> Deep-linked project modals (<code>?project=...</code>), interactive 3-step architecture flows, keyboard &amp; swipe navigation, and reduced-motion support.
       </p>
       <p>
         <code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>Vite</code> <code>CSS</code>
@@ -197,6 +197,7 @@ Software Engineering student at **Industrial University of Ho Chi Minh City (IUH
       <img src="https://img.shields.io/badge/Spring%20Boot-0F172A?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
       <img src="https://img.shields.io/badge/Zod-0F172A?style=flat-square&logo=zod&logoColor=3E67B1" alt="Zod" />
       <img src="https://img.shields.io/badge/JWT%20%2F%20Auth-0F172A?style=flat-square&logo=jsonwebtokens&logoColor=22D3EE" alt="JWT / Auth" />
+      <img src="https://img.shields.io/badge/Better%20Auth-0F172A?style=flat-square&logo=betterauth&logoColor=white" alt="Better Auth" />
     </td>
   </tr>
   <tr>
